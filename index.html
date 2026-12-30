@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RouteWeave | Route optimization</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><nav><b>RouteWeave</b><span>Route optimization</span></nav>
+<h1>Plan a shorter round trip.</h1><p>Compare a delivery list with the shortest straight-line round trip through up to ten stops.</p>
+<section><aside><h2>Stops in visit order</h2><label>Name, latitude, longitude<textarea id="points" rows="9" spellcheck="false">Depot,32.55,35.85
+A,32.57,35.87
+B,32.54,35.83
+C,32.58,35.84
+D,32.53,35.86
+E,32.56,35.88</textarea></label>
+<small>First row is the depot. Example coordinates are fictional stops around Irbid.</small>
+<button id="run">Optimize route</button><button class="muted" id="reset">Restore example</button><div role="alert" id="error"></div></aside>
+<article id="result" aria-live="polite"></article></section>
+<footer><span>Local processing · No uploads</span><span>RouteWeave / 1.0</span></footer></main></body></html>
